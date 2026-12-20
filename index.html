@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restu Adrian — Frontend &amp; Web3 Developer</title>
+  <meta name="description" content="Portofolio Restu Adrian, mahasiswa Teknik Informatika Universitas Pamulang. Lihat Web3 Wallet Dashboard, Personal Vault, dan Seleksa.">
+  <meta name="author" content="Restu Adrian">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Restu Adrian — Frontend &amp; Web3 Developer">
+  <meta property="og:description" content="Lihat cara saya mengembangkan dasbor MetaMask, kontrak Solidity, dan backend Seleksa untuk seleksi beasiswa.">
+  <link rel="canonical" href="https://restuuadrn.github.io/">
+  <meta property="og:url" content="https://restuuadrn.github.io/">
+  <meta property="og:image" content="https://restuuadrn.github.io/assets/images/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Foto Restu Adrian, Frontend dan Web3 Developer.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/images/mark.svg">
+  <link rel="preload" href="assets/fonts/manrope-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/images/restu.webp" as="image">
+  <script>
+    try {
+      if (localStorage.getItem('restu-theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/portfolio.css">
+  <link rel="stylesheet" href="styles/posters.css">
+  <link rel="stylesheet" href="styles/dialogs.css">
+  <script defer src="scripts/vendor/vue.global.prod.js"></script>
+  <script defer src="scripts/content.js"></script>
+  <script defer src="scripts/demos.js"></script>
+  <script defer src="scripts/components.js"></script>
+  <script defer src="scripts/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#konten">Lewati navigasi</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+    <symbol id="brand" viewBox="0 0 76 37"><path fill="currentColor" fill-rule="evenodd" d="M8 3h16c8 0 11 4 9 11-1.1 4.2-4.1 7.4-8.9 8.7L30 33.5H19.6l-5.5-10.1h-2.9L8.9 33.5H0L5 15h16c2.2 0 3.5-.8 4-2.6.3-1.5-.6-2.3-2.5-2.3H6.1ZM29 33.5 48 3h10.8l4.5 30.5h-9l-.7-5.8H43.3l4-6.9h5.5l-1.1-9.1-13 21.8z"/><circle fill="#bbfa59" cx="71" cy="29.5" r="4.2"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.2" y="4.3" width="19.6" height="15.4" rx="3.4"/><path d="m3.3 6.7 7.2 5.5a2.5 2.5 0 0 0 3 0l7.2-5.5"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.45"/><path d="M12 1.7v2.1m0 16.4v2.1M1.7 12h2.1m16.4 0h2.1M4.7 4.7l1.5 1.5m11.6 11.6 1.5 1.5M4.7 19.3l1.5-1.5M17.8 6.2l1.5-1.5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.2A9.2 9.2 0 0 1 9.8 3.1 9.1 9.1 0 1 0 20.8 14.2Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.7.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.2 1.5h17.6c1 0 1.7.7 1.7 1.7v17.6c0 1-.7 1.7-1.7 1.7H3.2c-1 0-1.7-.7-1.7-1.7V3.2c0-1 .7-1.7 1.7-1.7Zm3.3 2.9a1.85 1.85 0 1 0 0 3.7 1.85 1.85 0 1 0 0-3.7Zm-1.6 5.1V19h3.2V9.5Zm5.2 0V19h3.2v-4.7c0-1.25.25-2.45 1.8-2.45 1.52 0 1.57 1.44 1.57 2.56V19h3.18v-5.2c0-2.55-.54-4.56-3.58-4.56-1.45 0-2.46.8-2.89 1.58h-.05V9.5Z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.7"/><rect x="3" y="14" width="7" height="7" rx="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.7"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M4.5 16A2.6 2.6 0 0 1 3 13.5V5.8A2.8 2.8 0 0 1 5.8 3h7.7a2.6 2.6 0 0 1 2.6 1.9"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="view" viewBox="0 0 24 24"><path d="M1.5 12Q12-4.3 22.5 12 12 28.3 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5Z"/><path d="M13 2v7h7M8 13h8m-8 4h5"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="M7 6 1.5 12 7 18M17 6l5.5 6-5.5 6m-3-15-4 18"/></symbol>
+    <symbol id="blocks" viewBox="0 0 24 24"><path d="M12 1.8 21 7v10l-9 5.2L3 17V7L12 1.8ZM3 7l9 5 9-5M12 12v10M7.5 4.4l9 5v5.2"/></symbol>
+    <symbol id="db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.8" rx="8.5" ry="3.5"/><path d="M3.5 6v12.2c0 4.7 17 4.7 17 0V6M3.5 12c0 4.7 17 4.7 17 0"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6m18 0V3h-6m0 18h6v-6M3 15v6h6"/></symbol>
+    <symbol id="zoom-in" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.25"/><path d="M15.5 15.5 21 21M7 10h6m-3-3v6"/></symbol>
+    <symbol id="zoom-out" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.25"/><path d="M15.5 15.5 21 21M7 10h6"/></symbol>
+    <symbol id="school" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v6c3.5 3.4 8.5 3.4 12 0v-6M22 8v7"/></symbol>
+    <symbol id="work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 11q10 6 20 0M12 12v4"/></symbol>
+    <symbol id="symbol-wallet" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.95" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M12 2 2 7l10 5 10-5L12 2Z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></g></symbol>
+    <symbol id="symbol-vault" viewBox="0 0 26 26"><path d="M6.7 10V8a6.3 6.3 0 1 1 12.6 0v2" fill="none" stroke="currentColor" stroke-width="2.7"/><path fill="currentColor" fill-rule="evenodd" d="M5 9h16q3 0 3 3v9q0 3-3 3H5q-3 0-3-3v-9q0-3 3-3Zm8 3.4a2.45 2.45 0 0 0-1.1 4.64v3.05a1.1 1.1 0 0 0 2.2 0v-3.05A2.45 2.45 0 0 0 13 12.4Z"/></symbol>
+    <symbol id="symbol-seleksa" viewBox="0 0 44 44"><g fill="currentColor"><path fill-rule="evenodd" d="M2 12 21 3a2 2 0 0 1 2 0l19 9a1.2 1.2 0 0 1 0 2l-19 9a2 2 0 0 1-2 0L2 14a1.2 1.2 0 0 1 0-2ZM22 7q.65 5.2 7 6-6.3 1.1-7 6-.75-5.1-7-6 6.3-1.1 7-6Z"/><path opacity=".75" d="m5 19 15 7.3V41L6.9 34.5A3.6 3.6 0 0 1 5 31z"/><path d="M39 19 24 26.3V41l13.1-6.5A3.6 3.6 0 0 0 39 31z"/></g></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="#beranda" class="brand" aria-label="Restu Adrian, beranda">
+        <svg aria-hidden="true" viewBox="0 0 76 37"><use href="#brand"/></svg>
+      </a>
+      <nav id="nav" class="nav" aria-label="Navigasi utama">
+        <a href="#beranda" aria-current="location">Beranda</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#sertifikat">Sertifikat</a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" class="icon-btn theme-toggle" aria-label="Aktifkan tema terang" title="Aktifkan tema terang">
+          <svg aria-hidden="true" class="icon"><use href="#sun"/></svg>
+        </button>
+        <a class="button contact-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=restuadrian6@gmail.com"
+           target="_blank" rel="noopener noreferrer" title="Tulis pesan di Gmail" aria-label="Hubungi Saya lewat Gmail (tab baru)">
+          <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Hubungi Saya
+        </a>
+        <button type="button" class="icon-btn menu-toggle" aria-label="Buka menu" aria-controls="nav" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="konten">
+    <section class="hero" id="beranda" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="availability"><span aria-hidden="true"></span>Terbuka untuk kolaborasi</p>
+          <h1 id="headline">Restu Adrian<span class="accent">.</span></h1>
+          <p class="role">Frontend &amp; Web3 Developer</p>
+          <p class="bio">Mahasiswa Teknik Informatika di Universitas Pamulang. Saya membangun aplikasi web dan menulis <em>smart contract</em> untuk Ethereum.</p>
+          <div class="hero-actions">
+            <a href="#proyek" class="button primary"><svg aria-hidden="true" class="icon"><use href="#grid"/></svg>Lihat Proyek</a>
+            <span class="split" aria-hidden="true"></span>
+            <a class="icon-btn social" data-link="github" href="https://github.com/restuuadrn" rel="noopener noreferrer" target="_blank" aria-label="GitHub Restu Adrian" title="GitHub">
+              <svg aria-hidden="true" class="icon"><use href="#github"/></svg>
+            </a>
+            <a class="icon-btn social" data-link="linkedin" href="https://www.linkedin.com/in/restu-adrian-8861a9287/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn Restu Adrian" title="LinkedIn">
+              <svg aria-hidden="true" class="icon"><use href="#linkedin"/></svg>
+            </a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="photo">
+            <img src="assets/images/restu.webp" alt="Restu Adrian mengenakan kacamata dan kemeja hitam di dekat jendela" width="1600" height="1600" fetchpriority="high">
+          </div>
+          <svg class="electric-frame" viewBox="0 0 360 432" preserveAspectRatio="none" fill="none"
+               aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round">
+            <defs>
+              <linearGradient id="electric-color" x1="18%" y1="0%" x2="85%" y2="100%">
+                <stop stop-color="var(--bolt-lime)"/>
+                <stop offset=".46" stop-color="var(--bolt-mint)"/>
+                <stop offset="1" stop-color="var(--bolt-blue)"/>
+              </linearGradient>
+              <rect id="electric-rim" x="-2" y="-2" width="364" height="436" rx="38" pathLength="1000"/>
+              <path id="electric-arc" pathLength="1000" d="
+                M36 -2 58 -3 72 -1 93 -6 89 -3 111 -4 127 -10 135 -9 148 -13 144 -8 162 -10 176 -5 202 -2 215 -4 228 -2 251 -1 270 -4 282 -3 296 -6 304 -3 324 -2
+                337 0 350 6 356 14 362 26 362 41 365 62 361 75 364 90 371 106 369 114 374 133 369 126 371 145 366 156 367 163 362 181 362 212
+                360 228 364 246 362 258 368 274 366 279 371 289 368 304 373 316 366 312 367 329 363 346 363 365 361 382 363 397
+                360 409 352 420 339 429 323 434 304 435 283 433 266 438 257 437 237 447 242 441 223 444 208 439 196 440 178 435 152 434 140 432 125 435 103 434 87 438 70 436 61 438 37 434
+                25 432 13 426 4 418 -2 405 -2 391 -1 375 -5 356 -4 343 -11 319 -7 323 -10 304 -6 296 -5 286 -2 273 -3 255 -2 238
+                -1 214 -5 192 -2 183 -3 171 -8 152 -6 143 -14 127 -9 129 -10 113 -5 96 -7 87 -3 76 -2 55 -3 36 0 21 7 10 19 1 Z"/>
+            </defs>
+            <g class="electric-wire" stroke="url(#electric-color)">
+              <use href="#electric-rim" stroke-width="2.4"/>
+              <use href="#electric-arc" stroke-width="1.7"/>
+              <path class="electric-forks" stroke-width="1.05" d="
+                M111 -4 123 -13 132 -13 139 -21 151 -24 M144 -8 155 -4 163 -5 176 -2
+                M369 114 380 136 379 146 389 160 M379 146 383 158
+                M368 304 380 322 377 323 383 333 382 342 M366 312 362 328
+                M266 438 253 446 246 446 236 455 222 457 M242 441 225 437 214 439
+                M-10 304 -18 292 -17 283 -24 267 M-7 323 -1 308
+                M-10 113 -18 130 -17 140 -26 151 -23 162 M-17 140 -16 153"/>
+            </g>
+            <use href="#electric-rim" class="electric-sweep" stroke-width="2.2"/>
+            <use href="#electric-arc" class="electric-sweep electric-tip" stroke-width="1.55"/>
+          </svg>
+          <figcaption aria-hidden="true">@restuuadrn
+            <svg viewBox="0 0 160 18" fill="none" stroke-linecap="round" focusable="false">
+              <defs>
+                <path id="signature-ink" pathLength="1" d="M4 14Q40 3 98 4T154 8Q130 6 65 15"/>
+              </defs>
+              <use href="#signature-ink" class="signature-line" stroke="url(#electric-color)" stroke-width="3.1"/>
+              <use href="#signature-ink" class="signature-glint" stroke="#f5ffff" stroke-width="2.3"/>
+            </svg>
+          </figcaption>
+          <svg class="photo-lines" aria-hidden="true" focusable="false" viewBox="0 0 72 72" fill="none" stroke-linecap="round">
+            <defs>
+              <path id="portrait-rays" d="M12 33Q15 22 18 6M31 40Q45 24 54 17M39 58Q51 55 66 55"/>
+            </defs>
+            <use href="#portrait-rays" stroke="url(#electric-color)" stroke-width="5"/>
+            <use href="#portrait-rays" class="ray-glint" stroke="#fcfff3" stroke-width="2.6"/>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section id="proyek" class="wrap projects section" aria-labelledby="project-heading">
+      <div class="section-title">
+        <h2 id="project-heading">Proyek Pilihan<span class="accent">.</span></h2>
+        <a href="https://github.com/restuuadrn?tab=repositories" class="repo-link" aria-label="Lihat repositori GitHub Restu Adrian" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" class="icon"><use href="#github"/></svg><span><span class="full-link">Lihat<span class="desktop-word"> repositori</span> di </span>GitHub</span>
+        </a>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+      <noscript><p><a href="https://github.com/restuuadrn/web3_dshbrd">Web3 Wallet Dashboard</a> · <a href="https://github.com/restuuadrn/Projectfinal_Mancer">Personal Vault</a> · <a href="assets/images/projects/seleksa.webp">Seleksa</a></p></noscript>
+    </section>
+
+    <section class="wrap about section" id="tentang" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading">Tentang Saya<span class="accent">.</span></h2>
+        <div class="about-copy">
+          <p class="intro-line">Saya Restu Adrian, mahasiswa Teknik Informatika di Universitas Pamulang. Saya berfokus pada pengembangan frontend dan Web3.</p>
+          <p>Saya suka mencari cara untuk mempersingkat langkah pengguna. Di Web3 Wallet Dashboard, saya memakai ethers.js agar saldo langsung diperbarui saat pengguna berganti akun MetaMask, tanpa perlu memuat ulang halaman.</p>
+          <p>Selama tiga bulan di STIEBI, saya mengelola data mahasiswa dan Kartu Hasil Studi. Pengalaman itu saya bawa ke Seleksa, proyek tim untuk seleksi beasiswa. Saya mengembangkan API dan membuat aturan yang menandai nilai seri di batas kuota agar panitia bisa meninjaunya.</p>
+        </div>
+      </div>
+      <div class="profile-panel" id="profile-panel"></div>
+    </section>
+
+    <section class="wrap certificates section" id="sertifikat" aria-labelledby="cert-heading">
+      <div class="section-title">
+        <h2 id="cert-heading">Sertifikat<span class="accent">.</span></h2>
+        <p class="caption">Universitas Pamulang · 2024–2026</p>
+      </div>
+      <ul id="cert-list" class="cert-list"></ul>
+      <noscript>Aktifkan JavaScript untuk melihat pratinjau sertifikat.</noscript>
+    </section>
+
+    <section class="wrap contact section" id="kontak" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading">Mari berkolaborasi<span class="accent">.</span></h2>
+        <p>Untuk proyek web, peluang magang, atau diskusi seputar Web3.</p>
+      </div>
+      <div class="email-options">
+        <div class="email">
+          <a class="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=restuadrian6@gmail.com"
+             target="_blank" rel="noopener noreferrer" title="Tulis pesan di Gmail" aria-label="Tulis pesan ke restuadrian6@gmail.com di Gmail (tab baru)">
+            <svg aria-hidden="true" class="icon"><use href="#mail"/></svg>restuadrian6@gmail.com
+          </a>
+          <button class="icon-btn copy-email" type="button" title="Salin alamat email" aria-label="Salin alamat email"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+        </div>
+        <a class="email-app" href="mailto:restuadrian6@gmail.com">Buka aplikasi email</a>
+        <span class="copy-status" role="status"></span>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <small>© 2026 Restu Adrian</small>
+    <a href="https://github.com/restuuadrn" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://www.linkedin.com/in/restu-adrian-8861a9287/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="#beranda">Kembali ke atas</a>
+  </footer>
+  <div id="detail-host"></div>
+</body>
+</html>

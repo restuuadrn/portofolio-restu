@@ -1,0 +1,128 @@
+/* Logo dan layar proyek dipisah agar tajam saat ukuran kartu berubah.
+   Gambar utuh dapat diperbesar di panel detail. */
+.cover {
+  --tilt: -4.25deg;
+  --angle: 6deg;
+  --glass: #c2e2ff55;
+  --paper: #132338;
+  container-type: inline-size;
+  width: 100%;
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.51;
+  border-radius: 1.1rem;
+  overflow: hidden;
+  color: white;
+  background: #1155af;
+}
+.cover-wallet {
+  background:
+    radial-gradient(ellipse at 87% 90%,#a9edef 0%,transparent 54%),
+    linear-gradient(143deg,#041f7d 5%,#155ee9 48%,#7bc6f9 98%);
+}
+.cover-vault {
+  --tilt: 4deg;
+  --angle: -5deg;
+  --glass: #ffebc94f;
+  --paper: #221c1d;
+  color: #321b15;
+  background:
+    radial-gradient(ellipse at 96% 112%,#ffe6ba 0%,transparent 54%),
+    linear-gradient(128deg,#ffc975 1%,#ff9955 50%,#c84214);
+}
+.cover-seleksa {
+  --glass: #c3b1ff69;
+  --paper: #f7f7ff;
+  --tilt: -3.85deg;
+  --angle: 5deg;
+  background:
+    radial-gradient(ellipse at 75% 88%,#edc7ff,transparent 63%),
+    linear-gradient(120deg,#43219a 0%,#7657f2 58%,#bfaaff 95%);
+}
+.cover::before, .cover::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.cover::before { z-index: -1; }
+.cover-wallet::before {
+  inset: -36% -40% -85% 3%;
+  border-radius: 50%;
+  transform: rotate(-33deg) scaleY(.75);
+  background: repeating-radial-gradient(ellipse 58% 54% at 41% 106%, #082d9455 0%, #c5f6ff99 8%, #2c78eb88 8.3%,transparent 9.1%);
+}
+.cover-vault::before {
+  width: 116%;
+  aspect-ratio: 1;
+  right: -50%;
+  top: -21%;
+  transform: rotate(15deg);
+  border-radius: 50%;
+  background:
+    repeating-conic-gradient(from 3deg, #ffefc988 0deg .45deg, transparent .58deg 3deg),
+    radial-gradient(circle, #ffbd74 0 53%, #c74b19 53.5%, #ffd688 54%, #fbd07700 65%);
+  mask-image: radial-gradient(circle, transparent 49%, #000 49.25% 55%, transparent 55.3%);
+}
+.cover-seleksa::before {
+  inset: -45% -47% -45% 30%;
+  background: repeating-linear-gradient(116deg, #e5ddff0a 0%,#f1e8ff4d 12.5%,#27009331 12.68%,#3425a509 18%);
+  transform: skewY(-12deg);
+  mask-image: linear-gradient(95deg, transparent 2%,black 43%);
+}
+.cover::after {
+  z-index: 3;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #ffffff29;
+}
+.poster-brand {
+  position: absolute;
+  left: 6.9%;
+  top: 9.2%;
+  display: flex;
+  align-items: center;
+  gap: .33em;
+  color: inherit;
+  font: 700 1.4rem/1.15 var(--display);
+  font-size: 6.6cqw;
+  letter-spacing: -.052em;
+  word-spacing: .05em;
+}
+.poster-brand svg { flex: none; width: 1.1em; height: 1.1em; }
+.cover-seleksa .poster-brand { font-size: 7.15cqw; }
+.poster-frame {
+  position: absolute;
+  width: 86%;
+  top: 31%;
+  left: 7%;
+  padding: .9%;
+  border-radius: 3cqw;
+  background: var(--glass);
+  border: 1px solid #ffffff6b;
+  box-shadow: 0 3.5cqw 7cqw -1.4cqw #0d143775, 0 1.1cqw 1.4cqw #1b133630;
+  transform-origin: center;
+  transform: perspective(205cqw) rotateY(var(--angle)) rotate(var(--tilt));
+  transition: transform .58s var(--ease);
+}
+.poster-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2cqw;
+  background: var(--paper);
+}
+.cover-vault .poster-frame { width: 94%; left: 3%; top: 32%; }
+.cover-seleksa .poster-frame { width: 89%; left: 5.5%; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .project:hover .poster-frame, .project:focus-within .poster-frame {
+    transform: perspective(205cqw) translateY(-3.6%) rotateY(0deg) rotate(0deg) scale(1.015);
+  }
+}
+@media (min-width:801px) and (max-width:980px) {
+  .project .tags { gap: .25rem; }
+  .project .tags li { padding-inline: .35rem; font-size: .81rem; }
+}
+@media (max-width:370px) {
+  .project .tags { gap: .28rem; }
+  .project .tags li { padding-inline: .39rem; }
+}
